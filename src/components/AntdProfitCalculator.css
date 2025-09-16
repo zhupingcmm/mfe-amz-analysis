@@ -1,0 +1,419 @@
+/* Ant Design 自定义样式 */
+.ant-card {
+  border: none !important;
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.12) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.ant-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(102, 126, 234, 0.18) !important;
+}
+
+.ant-card-head {
+  border-bottom: 2px solid rgba(102, 126, 234, 0.1) !important;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%) !important;
+  padding: 16px 24px !important;
+}
+
+.ant-card-head-title {
+  color: #667eea !important;
+  font-weight: 700 !important;
+  font-size: 18px !important;
+}
+
+.ant-card-body {
+  padding: 24px !important;
+}
+
+/* 表单标签样式优化 */
+.ant-form-item-label > label {
+  color: #2c3e50 !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  margin-bottom: 8px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.ant-form-item {
+  margin-bottom: 24px !important;
+}
+
+.ant-form-item-label {
+  padding-bottom: 8px !important;
+}
+
+/* 输入框样式优化 */
+.ant-input-number,
+.ant-input {
+  border-radius: 12px !important;
+  border: 2px solid #e8ecf0 !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  font-weight: 500 !important;
+  height: 48px !important;
+  font-size: 14px !important;
+  padding: 12px 16px !important;
+}
+
+.ant-input-number-input {
+  height: 44px !important;
+  padding: 0 !important;
+}
+
+.ant-input-number:hover,
+.ant-input:hover {
+  border-color: #c5d0e6 !important;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.1) !important;
+}
+
+.ant-input-number:focus,
+.ant-input:focus,
+.ant-input-number-focused,
+.ant-input-focused {
+  border-color: #667eea !important;
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.15) !important;
+  transform: translateY(-1px);
+}
+
+.ant-btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  border: none !important;
+  border-radius: 12px !important;
+  height: 48px !important;
+  font-weight: 700 !important;
+  font-size: 16px !important;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.ant-btn-primary:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5) !important;
+}
+
+.ant-btn-default {
+  border-radius: 12px !important;
+  height: 48px !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+  border: 2px solid #667eea !important;
+  color: #667eea !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.ant-btn-default:hover {
+  background: #667eea !important;
+  color: white !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3) !important;
+}
+
+.ant-statistic-title {
+  color: #5a6c7d !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+}
+
+.ant-statistic-content-value {
+  font-family: 'Courier New', monospace !important;
+  font-weight: 800 !important;
+}
+
+.ant-divider {
+  border-color: rgba(102, 126, 234, 0.2) !important;
+  margin: 24px 0 !important;
+}
+
+.ant-alert {
+  border-radius: 12px !important;
+  border: none !important;
+}
+
+.ant-alert-warning {
+  background: linear-gradient(135deg, rgba(253, 203, 110, 0.1) 0%, rgba(253, 203, 110, 0.05) 100%) !important;
+  border-left: 4px solid #fdcb6e !important;
+}
+
+.ant-tooltip {
+  z-index: 9999 !important;
+}
+
+.ant-badge-count {
+  font-family: 'Courier New', monospace !important;
+  font-weight: 700 !important;
+  padding: 0 12px !important;
+  min-width: auto !important;
+}
+
+/* 自定义动画 */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.results-animation {
+  animation: slideInUp 0.6s ease-out;
+}
+
+/* 全屏布局优化 */
+.profit-calculator-container {
+  width: 100% !important;
+  max-width: none !important;
+  padding: 20px !important;
+  min-height: 100vh;
+}
+
+/* 大屏幕优化 */
+@media (min-width: 1200px) {
+  .profit-calculator-container {
+    padding: 30px 40px !important;
+  }
+  
+  .ant-row {
+    margin: 0 -20px !important;
+  }
+  
+  .ant-col {
+    padding: 0 20px !important;
+  }
+}
+
+/* 中等屏幕优化 */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .profit-calculator-container {
+    padding: 20px 30px !important;
+  }
+}
+
+/* 响应式优化 */
+@media (max-width: 767px) {
+  .profit-calculator-container {
+    padding: 15px !important;
+  }
+  
+  .ant-card {
+    margin-bottom: 16px;
+  }
+  
+  .ant-col {
+    margin-bottom: 8px;
+  }
+  
+  .ant-btn {
+    width: 100% !important;
+    margin-bottom: 8px;
+  }
+}
+
+/* 自定义渐变背景卡片 */
+.gradient-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.7) 100%) !important;
+  backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+/* 成功状态样式 */
+.profit-card {
+  background: linear-gradient(135deg, rgba(0, 184, 148, 0.1) 0%, rgba(0, 160, 133, 0.05) 100%) !important;
+  border-left: 4px solid #00b894 !important;
+}
+
+/* 亏损状态样式 */
+.loss-card {
+  background: linear-gradient(135deg, rgba(232, 67, 147, 0.1) 0%, rgba(232, 67, 147, 0.05) 100%) !important;
+  border-left: 4px solid #e84393 !important;
+}
+
+/* 标题渐变效果 */
+.gradient-title {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  font-weight: 800 !important;
+}
+
+
+/* 输入框前缀和后缀样式 */
+.ant-input-prefix,
+.ant-input-number-prefix {
+  color: #667eea !important;
+  font-weight: 600 !important;
+  margin-right: 8px !important;
+}
+
+.ant-input-suffix,
+.ant-input-number-suffix {
+  color: #667eea !important;
+  font-weight: 600 !important;
+  background: rgba(102, 126, 234, 0.1) !important;
+  padding: 4px 8px !important;
+  border-radius: 6px !important;
+  margin-left: 8px !important;
+  font-size: 12px !important;
+}
+
+/* 成本分解样式 */
+.cost-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.breakdown-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  border-bottom: 1px solid rgba(102, 126, 234, 0.08);
+}
+
+.breakdown-item:hover {
+  background: rgba(102, 126, 234, 0.05);
+  transform: translateX(4px);
+}
+
+.breakdown-item:last-child {
+  border-bottom: none;
+}
+
+.breakdown-item.total {
+  background: rgba(102, 126, 234, 0.1);
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.breakdown-item.profit {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  border: 1px solid rgba(102, 126, 234, 0.3);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.breakdown-label {
+  color: #5a6c7d;
+  font-weight: 600;
+  font-size: 14px;
+  flex: 1;
+}
+
+.breakdown-item.total .breakdown-label,
+.breakdown-item.profit .breakdown-label {
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.breakdown-value {
+  color: #2c3e50;
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  background: rgba(102, 126, 234, 0.08);
+  padding: 6px 12px;
+  border-radius: 6px;
+  min-width: 80px;
+  text-align: right;
+}
+
+.breakdown-value.positive {
+  color: #00b894;
+  background: rgba(0, 184, 148, 0.1);
+}
+
+.breakdown-value.negative {
+  color: #e84393;
+  background: rgba(232, 67, 147, 0.1);
+}
+
+.breakdown-item.total .breakdown-value {
+  background: rgba(102, 126, 234, 0.15);
+  color: #2c3e50;
+  font-weight: 800;
+}
+
+.breakdown-item.profit .breakdown-value {
+  font-size: 16px;
+  font-weight: 800;
+  padding: 8px 16px;
+}
+
+.breakdown-divider {
+  height: 2px;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(118, 75, 162, 0.2) 100%);
+  margin: 8px 0;
+  border-radius: 1px;
+}
+
+/* 产品信息录入区域样式优化 */
+.product-info-section {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  color: #667eea !important;
+  margin: 24px 0 16px 0 !important;
+  font-weight: 700 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-size: 16px !important;
+}
+
+.section-title:first-child {
+  margin-top: 0 !important;
+}
+
+/* 表单行间距优化 */
+.ant-row {
+  margin-bottom: 8px;
+}
+
+/* Divider 样式优化 */
+.ant-divider {
+  margin: 32px 0 !important;
+  border-color: rgba(102, 126, 234, 0.15) !important;
+}
+
+.ant-divider::before,
+.ant-divider::after {
+  border-top-color: rgba(102, 126, 234, 0.15) !important;
+}
+
+/* 工具提示样式 */
+.ant-tooltip {
+  max-width: 300px;
+}
+
+.ant-form-item-tooltip {
+  margin-left: 4px !important;
+}
+
+/* 响应式优化 */
+@media (max-width: 768px) {
+  .ant-form-item {
+    margin-bottom: 20px !important;
+  }
+  
+  .section-title {
+    font-size: 15px !important;
+    margin: 20px 0 12px 0 !important;
+  }
+  
+  .ant-input-number,
+  .ant-input {
+    height: 44px !important;
+    font-size: 13px !important;
+  }
+}
